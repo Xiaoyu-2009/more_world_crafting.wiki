@@ -195,8 +195,7 @@ Create script files in the `kubejs/server_scripts/` directory:
 ```
 // More World Crafting KubeJS-1.20.1 Code Examples
 ServerEvents.recipes(event => {
-    // Fluid Fusion: Throw two or more input items into fluid to fuse for a period of time to get output items
-    // [Input items over 8 will not display excess items]
+    // Fluid Fusion: Throw two or more input items into fluid to fuse for a period of time to get output items [Input items over 8 will not display excess items]
     event.recipes.more_world_crafting.fluid_fusion({
         ingredients: [
             'minecraft:diamond',
@@ -216,8 +215,7 @@ ServerEvents.recipes(event => {
         conversion_chance: 0.3 // Conversion success rate [percentage]
     })
 
-    // Void Conversion: Throw one or more input items into the void [Y-axis height -65] with a chance to convert
-    // to output items that appear in the converter's inventory [if inventory is full, items will drop]
+    // Void Conversion: Throw one or more input items into the void [Y-axis height -65] with a chance to convert to output items that appear in the converter's inventory [if inventory is full, items will drop]
     event.recipes.more_world_crafting.void_fusion({
         ingredient: 'minecraft:obsidian', // Input item
         result: 'minecraft:crying_obsidian', // Output item
@@ -233,8 +231,7 @@ ServerEvents.recipes(event => {
         // [fire_type: "minecraft:fire" "minecraft:soul_fire" "minecraft:campfire" "minecraft:soul_campfire"]
     })
 
-    // Lightning Conversion: Throw one or more input items [with a chance to attract lightning]
-    // After lightning strikes, items have a chance to convert to output items
+    // Lightning Conversion: Throw one or more input items [with a chance to attract lightning] After lightning strikes, items have a chance to convert to output items
     event.recipes.more_world_crafting.lightning_conversion({
         ingredient: 'minecraft:iron_block', // Input item
         result: 'minecraft:diamond_block', // Output item
@@ -244,16 +241,14 @@ ServerEvents.recipes(event => {
         // [weather_id: "minecraft:clear" "minecraft:rain" "minecraft:thunder"]
     })
 
-    // Explosion Conversion: Throw one or more input items into the range of about-to-explode explosives [e.g., TNT]
-    // After explosion, items have a chance to convert to output items
+    // Explosion Conversion: Throw one or more input items into the range of about-to-explode explosives [e.g., TNT] After explosion, items have a chance to convert to output items
     event.recipes.more_world_crafting.explosion_conversion({
         ingredient: 'minecraft:stone', // Input item
         result: 'minecraft:cobblestone', // Output item
         conversion_chance: 1.0 // Conversion success rate [percentage]
     })
 
-    // Crushing Conversion: Throw one or more input items, then specified gravity blocks fall from specified height
-    // above the items, with a chance to convert input items to output items
+    // Crushing Conversion: Throw one or more input items, then specified gravity blocks fall from specified height above the items, with a chance to convert input items to output items
     event.recipes.more_world_crafting.crushing_conversion({
         ingredient: 'minecraft:wheat', // Input item
         result: 'minecraft:bread', // Output item
@@ -274,8 +269,7 @@ import mods.more_world_crafting.MoreWorldCrafting;
 
 // 1. Fluid Fusion [Recipe Example]
 
-// Water Source Fusion - Throw two or more input items into fluid to fuse for a period of time to get output items
-// [Input items over 8 will not display excess items]
+// Water Source Fusion - Throw two or more input items into fluid to fuse for a period of time to get output items [Input items over 8 will not display excess items]
 MoreWorldCrafting.fluidFusion.addRecipe("netherite_fusion", // Recipe name
     [<item:minecraft:iron_ingot>, <item:minecraft:gold_ingot>*3], // Input items
     <item:minecraft:diamond>, // Output item
@@ -295,8 +289,7 @@ MoreWorldCrafting.fluidConversion.addRecipe("cobblestone_to_obsidian", // Recipe
 
 // 3. Void Conversion [Recipe Example]
 
-// Void Conversion - Throw one or more input items into the void [Y-axis height -65] with a chance to convert
-// to output items that appear in the converter's inventory [if inventory is full, items will drop]
+// Void Conversion - Throw one or more input items into the void [Y-axis height -65] with a chance to convert to output items that appear in the converter's inventory [if inventory is full, items will drop]
 MoreWorldCrafting.voidFusion.addRecipe("nether_star_to_dragon_egg", // Recipe name
     <item:minecraft:nether_star>, // Input item
     <item:minecraft:dragon_egg>, // Output item
@@ -316,8 +309,7 @@ MoreWorldCrafting.fireFusion.addRecipe("cook_beef", // Recipe name
 
 // 5. Lightning Conversion [Recipe Example]
 
-// Lightning Conversion - Throw one or more input items [with a chance to attract lightning]
-// After lightning strikes, items have a chance to convert to output items
+// Lightning Conversion - Throw one or more input items [with a chance to attract lightning] After lightning strikes, items have a chance to convert to output items
 MoreWorldCrafting.lightningConversion.addRecipe("sand_to_glass", // Recipe name
     <item:minecraft:sand>, // Input item
     <item:minecraft:glass>, // Output item
@@ -329,8 +321,7 @@ MoreWorldCrafting.lightningConversion.addRecipe("sand_to_glass", // Recipe name
 
 // 6. Explosion Conversion [Recipe Example]
 
-// Explosion Conversion - Throw one or more input items into the range of about-to-explode explosives [e.g., TNT]
-// After explosion, items have a chance to convert to output items
+// Explosion Conversion - Throw one or more input items into the range of about-to-explode explosives [e.g., TNT] After explosion, items have a chance to convert to output items
 MoreWorldCrafting.explosionConversion.addRecipe("stone_fragments", // Recipe name
     <item:minecraft:stone>, // Input item
     <item:minecraft:gravel>, // Output item
@@ -339,8 +330,7 @@ MoreWorldCrafting.explosionConversion.addRecipe("stone_fragments", // Recipe nam
 
 // 7. Crushing Conversion [Recipe Example]
 
-// Anvil Crushing - Throw one or more input items, then specified gravity blocks fall from specified height
-// above the items, with a chance to convert input items to output items
+// Anvil Crushing - Throw one or more input items, then specified gravity blocks fall from specified height above the items, with a chance to convert input items to output items
 MoreWorldCrafting.crushingConversion.addRecipe("iron_ore_crushing", // Recipe name
     <item:minecraft:iron_ore>, // Input item
     <item:minecraft:raw_iron> * 3, // Output item * quantity
